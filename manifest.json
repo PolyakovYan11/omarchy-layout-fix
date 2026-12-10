@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "polyakovya.layout-fix",
+  "name": "Layout Fix",
+  "version": "1.0.0",
+  "author": "polyakovya",
+  "description": "Исправление русской и английской раскладки в текстовом поле",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Layout Fix",
+    "description": "Исправить раскладку в текущем поле: Super+Shift+R",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
